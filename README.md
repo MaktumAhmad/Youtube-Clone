@@ -51,7 +51,7 @@ youtube-clone/
 │   ├── video.css
 │   └── flexbox.html
 │
-└── youtube.html
+└── index.html
 ```
 
 ## Getting Started
